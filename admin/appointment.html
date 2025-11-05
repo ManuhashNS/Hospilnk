@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/animations.css">  
+    <link rel="stylesheet" href="../css/main.css">  
+    <link rel="stylesheet" href="../css/admin.css">
+    <title>Appointments</title>
+    <style>
+        .popup {
+            animation: transitionIn-Y-bottom 0.5s;
+        }
+        .sub-table {
+            animation: transitionIn-Y-bottom 0.5s;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Sidebar Menu -->
+        <div class="menu">
+            <table class="menu-container" border="0">
+                <tr>
+                    <td colspan="2" style="padding:10px">
+                        <table class="profile-container" border="0">
+                            <tr>
+                                <td width="30%" style="padding-left:20px">
+                                    <img src="../img/user.png" alt="" width="100%" style="border-radius:50%">
+                                </td>
+                                <td>
+                                    <p class="profile-title">Administrator</p>
+                                    <p class="profile-subtitle">admin@example.com</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td colspan="2">
+                                    <a href="../logout.html"><input type="button" value="Log out" class="logout-btn btn-primary-soft btn"></a>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr class="menu-row">
+                    <td class="menu-btn"><a href="index.html">Dashboard</a></td>
+                </tr>
+                <tr class="menu-row">
+                    <td class="menu-btn"><a href="doctors.html">Doctors</a></td>
+                </tr>
+                <tr class="menu-row">
+                    <td class="menu-btn"><a href="schedule.html">Schedule</a></td>
+                </tr>
+                <tr class="menu-row">
+                    <td class="menu-btn menu-active"><a href="appointment.html">Appointments</a></td>
+                </tr>
+                <tr class="menu-row">
+                    <td class="menu-btn"><a href="patient.html">Patients</a></td>
+                </tr>
+            </table>
+        </div>
+
+        <!-- Main Body -->
+        <div class="dash-body">
+            <table width="100%">
+                <tr>
+                    <td width="13%">
+                        <a href="appointment.html"><button class="login-btn btn-primary-soft btn btn-icon-back">Back</button></a>
+                    </td>
+                    <td>
+                        <p style="font-size: 23px;">Appointment Manager</p>
+                    </td>
+                    <td width="15%">
+                        <p style="font-size: 14px; color: rgb(119, 119, 119); text-align: right;">Today's Date</p>
+                    </td>
+                    <td width="10%">
+                        <button class="btn-label"><img src="../img/calendar.svg" width="100%"></button>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="4" style="padding-top:10px;">
+                        <p class="heading-main12">All Appointments</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="4">
+                        <center>
+                            <table class="filter-container" border="0">
+                                <tr>
+                                    <td width="10%"></td>
+                                    <td width="5%" style="text-align: center;">Date:</td>
+                                    <td width="30%">
+                                        <input type="date" id="date" class="input-text" style="width: 95%;">
+                                    </td>
+                                    <td width="5%" style="text-align: center;">Doctor:</td>
+                                    <td width="30%">
+                                        <select id="docid" class="box" style="width:90% ;height: 37px;">
+                                            <option value="" disabled selected>Choose Doctor</option>
+                                            <!-- Add doctor options dynamically here -->
+                                        </select>
+                                    </td>
+                                    <td width="12%">
+                                        <input type="submit" value="Filter" class="btn-primary-soft btn button-icon" onclick="handleFilterSubmit(event)">
+                                    </td>
+                                </tr>
+                            </table>
+                        </center>
+                    </td>
+                </tr>
+
+                <!-- Appointment List -->
+                <tr>
+                    <td colspan="4">
+                        <center>
+                            <table class="sub-table scrolldown" width="93%" border="0">
+                                <thead>
+                                    <tr>
+                                        <th>Patient Name</th>
+                                        <th>Appointment Number</th>
+                                        <th>Doctor</th>
+                                        <th>Session Title</th>
+                                        <th>Session Date & Time</th>
+                                        <th>Appointment Date</th>
+                                        <th>Events</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="appointments-table-body">
+                                    <!-- Appointments will be dynamically inserted here -->
+                                </tbody>
+                            </table>
+                        </center>
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+</body>
+</html>

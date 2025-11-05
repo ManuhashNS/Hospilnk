@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/animations.css">  
+    <link rel="stylesheet" href="../css/main.css">  
+    <link rel="stylesheet" href="../css/admin.css">
+    <title>Doctor Edit</title>
+</head>
+<body>
+
+<div class="container">
+    <div class="menu">
+        <!-- Sidebar and menu similar to previous examples -->
+        <table class="menu-container" border="0">
+            <!-- Profile and menu sections -->
+        </table>
+    </div>
+
+    <div class="dash-body">
+        <form onsubmit="handleFormSubmission(event)">
+            <table width="100%">
+                <tr>
+                    <td width="13%">
+                        <a href="doctors.html"><button class="login-btn btn-primary-soft btn btn-icon-back">Back</button></a>
+                    </td>
+                    <td>
+                        <p style="font-size: 23px;">Edit Doctor</p>
+                    </td>
+                    <td width="15%">
+                        <p style="font-size: 14px; color: rgb(119, 119, 119); text-align: right;">Today's Date</p>
+                        <p class="heading-sub12"><?php echo date('Y-m-d'); ?></p>
+                    </td>
+                    <td width="10%">
+                        <button class="btn-label"><img src="../img/calendar.svg" width="100%"></button>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="4" style="padding-top:10px;">
+                        <p class="heading-main12">Edit Doctor Details</p>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="4">
+                        <center>
+                            <table class="sub-table" width="93%" border="0">
+                                <tr>
+                                    <td><label>Name</label></td>
+                                    <td><input type="text" id="name" required></td>
+                                </tr>
+                                <tr>
+                                    <td><label>Old Email</label></td>
+                                    <td><input type="email" id="oldemail" readonly></td>
+                                </tr>
+                                <tr>
+                                    <td><label>Specialties</label></td>
+                                    <td><input type="text" id="spec" required></td>
+                                </tr>
+                                <tr>
+                                    <td><label>Email</label></td>
+                                    <td><input type="email" id="email" required></td>
+                                </tr>
+                                <tr>
+                                    <td><label>Phone</label></td>
+                                    <td><input type="text" id="tele" required></td>
+                                </tr>
+                                <tr>
+                                    <td><label>Password</label></td>
+                                    <td><input type="password" id="password" required></td>
+                                </tr>
+                                <tr>
+                                    <td><label>Confirm Password</label></td>
+                                    <td><input type="password" id="cpassword" required></td>
+                                </tr>
+                                <tr>
+                                    <td colspan="2">
+                                        <input type="hidden" id="id">
+                                        <button type="submit" class="login-btn btn-primary-soft btn">Update Doctor</button>
+                                    </td>
+                                </tr>
+                            </table>
+                        </center>
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </div>
+</div>
+
+</body>
+</html>

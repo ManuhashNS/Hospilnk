@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit User</title>
+</head>
+<body>
+    <h2>Edit User Profile</h2>
+    <form id="editForm">
+        <input type="hidden" name="id00" id="id00" value="123"> <!-- Example user ID -->
+        <label for="name">Name: </label>
+        <input type="text" name="name" id="name" required><br><br>
+        
+        <label for="oldemail">Old Email: </label>
+        <input type="email" name="oldemail" id="oldemail" required><br><br>
+
+        <label for="spec">Specialties: </label>
+        <input type="text" name="spec" id="spec" required><br><br>
+
+        <label for="email">Email: </label>
+        <input type="email" name="email" id="email" required><br><br>
+
+        <label for="Tele">Telephone: </label>
+        <input type="tel" name="Tele" id="Tele" required><br><br>
+
+        <label for="password">Password: </label>
+        <input type="password" name="password" id="password" required><br><br>
+
+        <label for="cpassword">Confirm Password: </label>
+        <input type="password" name="cpassword" id="cpassword" required><br><br>
+
+        <button type="button" onclick="submitForm()">Update Profile</button>
+    </form>
+
+</body>
+</html>

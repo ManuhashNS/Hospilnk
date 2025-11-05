@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/admin.css">
+    <title>Patients</title>
+    <style>
+        .popup {
+            animation: transitionIn-Y-bottom 0.5s;
+        }
+
+        .sub-table {
+            animation: transitionIn-Y-bottom 0.5s;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="menu">
+            <table class="menu-container" border="0">
+                <tr>
+                    <td style="padding:10px" colspan="2">
+                        <table border="0" class="profile-container">
+                            <tr>
+                                <td width="30%" style="padding-left:20px">
+                                    <img src="../img/user.png" alt="" width="100%" style="border-radius:50%">
+                                </td>
+                                <td style="padding:0px;margin:0px;">
+                                    <p class="profile-title" id="profile-name">Gnaneswar Medepalli</p>
+                                    <p class="profile-subtitle" id="profile-email">gnaneswar@example.com</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td colspan="2">
+                                    <button class="logout-btn btn-primary-soft btn" onclick="logout()">Log out</button>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <!-- Menu Items -->
+                <tr class="menu-row">
+                    <td class="menu-btn menu-icon-dashbord">
+                        <a href="index.html" class="non-style-link-menu">
+                            <div>
+                                <p class="menu-text">Dashboard</p>
+                            </div>
+                        </a>
+                    </td>
+                </tr>
+                <!-- Other Menu Items -->
+                <tr class="menu-row">
+                    <td class="menu-btn menu-icon-settings">
+                        <a href="settings.html" class="non-style-link-menu">
+                            <div>
+                                <p class="menu-text">Settings</p>
+                            </div>
+                        </a>
+                    </td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="dash-body">
+            <table border="0" width="100%" style="border-spacing: 0;margin:0;padding:0;margin-top:25px;">
+                <tr>
+                    <td width="13%">
+                        <button class="login-btn btn-primary-soft btn" onclick="goBack()">Back</button>
+                    </td>
+                    <td>
+                        <form action="" method="post" class="header-search">
+                            <input type="search" name="search12" class="input-text header-searchbar" placeholder="Search Patient name or Email" list="patient">
+                            <input type="submit" value="Search" name="search" class="login-btn btn-primary btn">
+                        </form>
+                    </td>
+                    <td width="15%">
+                        <p style="font-size: 14px;color: rgb(119, 119, 119);padding: 0;margin: 0;text-align: right;">
+                            Today's Date
+                        </p>
+                        <p class="heading-sub12" id="current-date" style="padding: 0;margin: 0;">
+                            <!-- Date will be inserted here by JavaScript -->
+                        </p>
+                    </td>
+                    <td width="10%">
+                        <button class="btn-label">
+                            <img src="../img/calendar.svg" width="100%">
+                        </button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td colspan="4" style="padding-top:10px;">
+                        <p class="heading-main12" id="patients-title" style="margin-left: 45px;font-size:18px;color:rgb(49, 49, 49)">My Patients</p>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td colspan="4">
+                        <center>
+                            <div class="abc scroll">
+                                <table width="93%" class="sub-table scrolldown">
+                                    <thead>
+                                        <tr>
+                                            <th class="table-headin">Name</th>
+                                            <th class="table-headin">Telephone</th>
+                                            <th class="table-headin">Email</th>
+                                            <th class="table-headin">Date of Birth</th>
+                                            <th class="table-headin">Events</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="patient-table-body">
+                                        <!-- Dynamic content will go here -->
+                                    </tbody>
+                                </table>
+                            </div>
+                        </center>
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </div>
+
+    <!-- View Patient Popup -->
+    <div id="popup1" class="overlay">
+        <div class="popup">
+            <center>
+                <a class="close" href="patient.html">&times;</a>
+                <div class="content">
+                    <table width="80%" class="sub-table scrolldown add-doc-form-container">
+                        <tr>
+                            <td><p style="font-size: 25px;font-weight: 500;">View Details</p></td>
+                        </tr>
+                        <tr><td><label>Patient ID: </label>P-12345</td></tr>
+                        <tr><td><label>Name: </label>Abhinay Reddy</td></tr>
+                        <tr><td><label>Email: </label>abhi.mus@example.com</td></tr>
+                        <tr><td><label>Telephone: </label>1234567890</td></tr>
+                        <tr><td><label>Address: </label>Dharmavaram, City, Country</td></tr>
+                        <tr><td><label>Date of Birth: </label>1990-01-01</td></tr>
+                        <tr><td><button onclick="closePopup()">OK</button></td></tr>
+                    </table>
+                </div>
+            </center>
+        </div>
+    </div>
+</body>
+
+</html>

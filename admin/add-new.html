@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/admin.css">
+    <title>Doctor</title>
+    <style>
+        .popup {
+            animation: transitionIn-Y-bottom 0.5s;
+        }
+    </style>
+</head>
+<body>
+    <center>
+        <div class="container">
+            <form id="doctorForm" onsubmit="handleFormSubmit(event)">
+                <table border="0" style="width: 69%;">
+                    <tr>
+                        <td colspan="2">
+                            <p class="header-text">Add New Doctor</p>
+                            <p class="sub-text">Fill in the details to add a new doctor.</p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="label-td" colspan="2">
+                            <label for="name" class="form-label">Name: </label>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="label-td" colspan="2">
+                            <input type="text" id="name" class="input-text" placeholder="Doctor's Name" required>
+                        </td>
+                    </tr>
+                        <td class="label-td" colspan="2">
+                            <label for="spec" class="form-label">Specialty: </label>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="label-td" colspan="2">
+                            <input type="text" id="spec" class="input-text" placeholder="Specialty" required>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="label-td" colspan="2">
+                            <label for="email" class="form-label">Email: </label>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="label-td" colspan="2">
+                            <input type="email" id="email" class="input-text" placeholder="Email Address" required>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="label-td" colspan="2">
+                            <label for="tele" class="form-label">Phone Number: </label>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="label-td" colspan="2">
+                            <input type="tel" id="tele" class="input-text" placeholder="Phone Number" required>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="label-td" colspan="2">
+                            <label for="password" class="form-label">Password: </label>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="label-td" colspan="2">
+                            <input type="password" id="password" class="input-text" placeholder="Password" required>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="label-td" colspan="2">
+                            <label for="cpassword" class="form-label">Confirm Password: </label>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="label-td" colspan="2">
+                            <input type="password" id="cpassword" class="input-text" placeholder="Confirm Password" required>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td colspan="2">
+                            <div id="error-message"></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <button type="reset" class="login-btn btn-primary-soft btn">Reset</button>
+                        </td>
+                        <td>
+                            <button type="submit" class="login-btn btn-primary btn">Add Doctor</button>
+                        </td>
+                    </tr>
+                </table>
+            </form>
+        </div>
+    </center>
+</body>
+</html>

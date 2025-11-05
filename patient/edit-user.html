@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/animations.css">  
+    <link rel="stylesheet" href="../css/main.css">  
+    <link rel="stylesheet" href="../css/admin.css">
+    <title>Edit Profile</title>
+    <style>
+        .popup {
+            animation: transitionIn-Y-bottom 0.5s;
+        }
+        .sub-table {
+            animation: transitionIn-Y-bottom 0.5s;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="menu">
+            <table class="menu-container" border="0">
+                <tr>
+                    <td style="padding:10px" colspan="2">
+                        <table border="0" class="profile-container">
+                            <tr>
+                                <td width="30%" style="padding-left:20px">
+                                    <img src="../img/user.png" alt="" width="100%" style="border-radius:50%">
+                                </td>
+                                <td style="padding:0px;margin:0px;">
+                                    <p class="profile-title" id="username">Gnaneswar Medepalli</p>
+                                    <p class="profile-subtitle" id="useremail">gnaneswar@example.com</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td colspan="2">
+                                    <button onclick="logout()" class="logout-btn btn-primary-soft btn">Log out</button>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <!-- Menu options -->
+                <tr class="menu-row">
+                    <td class="menu-btn menu-icon-home">
+                        <a href="index.html" class="non-style-link-menu"><div><p class="menu-text">Home</p></div></a>
+                    </td>
+                </tr>
+                <tr class="menu-row">
+                    <td class="menu-btn menu-icon-doctor">
+                        <a href="doctors.html" class="non-style-link-menu"><div><p class="menu-text">All Doctors</p></a></div>
+                    </td>
+                </tr>
+                <tr class="menu-row">
+                    <td class="menu-btn menu-icon-session">
+                        <a href="schedule.html" class="non-style-link-menu"><div><p class="menu-text">Scheduled Sessions</p></div></a>
+                    </td>
+                </tr>
+                <tr class="menu-row">
+                    <td class="menu-btn menu-icon-appointment">
+                        <a href="appointment.html" class="non-style-link-menu"><div><p class="menu-text">My Bookings</p></a></div>
+                    </td>
+                </tr>
+                <tr class="menu-row">
+                    <td class="menu-btn menu-icon-settings">
+                        <a href="settings.html" class="non-style-link-menu"><div><p class="menu-text">Settings</p></a></div>
+                    </td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="dash-body">
+            <form id="edit-profile-form" method="POST" onsubmit="return validateForm(event)">
+                <input type="hidden" name="id00" id="id00" value="1">
+                <input type="hidden" name="oldemail" id="oldemail" value="gnaneswar@example.com">
+
+                <div class="form-container">
+                    <label for="name" class="form-label">Name:</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name" value="Gnaneswar Medepalli" required><br><br>
+
+                    <label for="address" class="form-label">Address:</label>
+                    <textarea id="address" name="address" placeholder="Enter your address" required>Vijayawada</textarea><br><br>
+
+                    <label for="email" class="form-label">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" value="gnaneswar@example.com" required><br><br>
+
+                    <label for="tele" class="form-label">Telephone:</label>
+                    <input type="tel" id="Tele" name="Tele" placeholder="Enter your phone number" value="9347378403" required><br><br>
+
+                    <label for="password" class="form-label">Password:</label>
+                    <input type="password" id="password" name="password" placeholder="Enter your password" required><br><br>
+
+                    <label for="cpassword" class="form-label">Confirm Password:</label>
+                    <input type="password" id="cpassword" name="cpassword" placeholder="Confirm your password" required><br><br>
+
+                    <input type="submit" value="Save Changes" class="login-btn btn-primary btn">
+                </div>
+
+                <div id="error-message" style="color: red;"></div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
